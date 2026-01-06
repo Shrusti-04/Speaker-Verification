@@ -1,0 +1,11 @@
+Phase 2: SC-Enhanced ECAPA-TDNN
+==================================================
+
+EER: 4.25%
+EER Threshold: 0.3421
+minDCF (Ptarget=0.01): 0.0023
+minDCF Threshold: 0.4648
+
+Number of trials: 86412
+  Genuine pairs: 85137
+  Impostor pairs: 1275

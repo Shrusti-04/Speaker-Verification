@@ -1,0 +1,26 @@
+{
+  "phase1": {
+    "eer": 5.536958202719674,
+    "eer_threshold": 0.3681762262208443,
+    "min_dcf": 0.0029181202062557995,
+    "min_dcf_threshold": 0.5340689420700073,
+    "n_trials": 86412,
+    "n_genuine": 85137,
+    "n_impostor": 1275
+  },
+  "phase2": {
+    "eer": 4.254319518804437,
+    "eer_threshold": 0.3420733998407598,
+    "min_dcf": 0.002319747894224465,
+    "min_dcf_threshold": 0.46481895446777344,
+    "n_trials": 86412,
+    "n_genuine": 85137,
+    "n_impostor": 1275
+  },
+  "improvements": {
+    "eer_diff": 1.2826386839152368,
+    "min_dcf_diff": 0.0005983723120313346,
+    "eer_relative": 23.165041832629747,
+    "min_dcf_relative": 20.505403127278914
+  }
+}

@@ -1,0 +1,11 @@
+Phase 3: SimAM-Enhanced ECAPA-TDNN
+==================================================
+
+EER: 3.34%
+EER Threshold: 0.3549
+minDCF (Ptarget=0.01): 0.0024
+minDCF Threshold: 0.4979
+
+Number of trials: 86412
+  Genuine pairs: 85137
+  Impostor pairs: 1275

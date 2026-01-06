@@ -1,0 +1,70 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# PyTorch
+*.pt
+*.pth
+*.ckpt
+
+# Training outputs (exclude checkpoints, keep structure)
+phase1_results/checkpoints/*.pt
+phase2_sc_results/checkpoints/*.pt
+phase3_simam_results/checkpoints/*.pt
+phase1_results/embeddings/
+phase2_sc_results/embeddings/
+phase3_simam_results/embeddings/
+phase1_results/scores/
+phase2_sc_results/scores/
+phase3_simam_results/scores/
+
+# TensorBoard logs
+**/logs/events.out.tfevents.*
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Data (large files)
+data_speaker_split/train/
+data_speaker_split/val/
+data_speaker_split/test/
+*.wav
+*.flac
+*.mp3
+
+# Temporary files
+*.tmp
+*.bak
+*.log

@@ -1,0 +1,11 @@
+Phase 1: Pretrained ECAPA-TDNN Baseline
+==================================================
+
+EER: 5.54%
+EER Threshold: 0.3682
+minDCF (Ptarget=0.01): 0.0029
+minDCF Threshold: 0.5341
+
+Number of trials: 86412
+  Genuine pairs: 85137
+  Impostor pairs: 1275
